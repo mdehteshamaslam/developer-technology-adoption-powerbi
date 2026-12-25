@@ -1,0 +1,2 @@
+# Python 3.11+ standard library for acquisition, cleaning and verification.
+matplotlib>=3.7,<4

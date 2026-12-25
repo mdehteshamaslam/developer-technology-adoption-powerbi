@@ -1,0 +1,10 @@
+{
+ "name":"StackScope",
+ "dataColors":["#567FBD","#158B85","#7754A6","#53C4AD","#A9B9D1","#B36B29"],
+ "background":"#EEF3F8",
+ "foreground":"#202F43",
+ "tableAccent":"#158B85",
+ "good":"#158B85",
+ "neutral":"#567FBD",
+ "bad":"#B36B29"
+}

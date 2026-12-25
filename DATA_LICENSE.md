@@ -1,0 +1,9 @@
+# Data attribution and license
+
+Source: Stack Overflow / Stack Exchange, Inc., **2025 Stack Overflow Annual Developer Survey**. Official archive: https://github.com/StackExchange/Survey/tree/main/packages/archive/2025. Source results: https://survey.stackoverflow.co/2025/technology. Retrieved 25 December 2026.
+
+The survey database and this adapted aggregate database (including raw aggregate extraction, cleaned data, summary tables and embedded aggregate data in index.html) are made available under **Open Database License (ODbL) 1.0**: https://opendatacommons.org/licenses/odbl/1-0/. Individual source cell contents are licensed under **Database Contents License (DbCL) 1.0**: https://opendatacommons.org/licenses/dbcl/1-0/. These notices follow the publisher's stated data terms: https://github.com/StackExchange/Survey#license-and-data-attribution.
+
+Reuse requires attribution, preservation of notices, sharing adapted databases under ODbL, and open access to redistributed database versions. No technological or contractual restrictions are placed on the included aggregate tables and their reproducible acquisition. The original source and adapted data are publicly accessible; no person-level data are redistributed in this project. The ODbL and DbCL links are the governing license texts. The project is an independent portfolio analysis, not affiliated with or endorsed by Stack Overflow; no Stack Overflow logo or branding is reproduced. The project code is separate from the licensed source data.
+
+Adaptations: selected three multi-select technology domains, derived broad mutually exclusive cohorts, retained paired nonempty responses, counted used/wanted/overlap within each category and cohort, generated star schema and derived metrics. No source free text, respondent identifiers, demographics, location or compensation are published.

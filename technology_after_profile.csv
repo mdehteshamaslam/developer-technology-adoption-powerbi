@@ -1,0 +1,9 @@
+Field,Rows,BlankOrNull,Distinct
+CategoryKey,798,0,3
+CohortKey,798,0,7
+TechnologyKey,798,0,114
+UsedCount,798,0,487
+WantedCount,798,0,475
+BothCount,798,0,392
+NewInterestCount,798,0,276
+UsedOnlyCount,798,0,351

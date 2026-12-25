@@ -1,0 +1,22 @@
+Category,Cohort,Respondents,HaveAnswered,WantAnswered,Paired,HaveOnly,WantOnly,Neither
+Languages,Data & AI professionals,2113,1511,1296,1296,215,0,602
+Languages,Full-stack professionals,11785,8730,7455,7455,1275,0,3055
+Languages,Back-end professionals,6252,4560,3992,3992,568,0,1692
+Languages,Front-end professionals,1793,1293,1081,1081,212,0,500
+Languages,Platform & DevOps professionals,1124,840,733,733,107,0,284
+Languages,Other professional developers,14400,7817,6609,6609,1208,0,6583
+Languages,Other respondents,11724,6920,5913,5913,1007,0,4804
+Databases,Data & AI professionals,2113,1311,1037,1037,274,0,802
+Databases,Full-stack professionals,11785,8250,6461,6461,1789,0,3535
+Databases,Back-end professionals,6252,4227,3371,3371,856,0,2025
+Databases,Front-end professionals,1793,745,538,538,207,0,1048
+Databases,Platform & DevOps professionals,1124,739,571,571,168,0,385
+Databases,Other professional developers,14400,5618,4243,4243,1375,0,8782
+Databases,Other respondents,11724,4660,3512,3512,1148,0,7064
+Cloud & infrastructure,Data & AI professionals,2113,1259,997,997,262,0,854
+Cloud & infrastructure,Full-stack professionals,11785,7334,5930,5930,1404,0,4451
+Cloud & infrastructure,Back-end professionals,6252,4030,3265,3265,765,0,2222
+Cloud & infrastructure,Front-end professionals,1793,888,700,700,188,0,905
+Cloud & infrastructure,Platform & DevOps professionals,1124,803,658,658,145,0,321
+Cloud & infrastructure,Other professional developers,14400,5679,4467,4467,1212,0,8721
+Cloud & infrastructure,Other respondents,11724,4265,3398,3398,867,0,7459

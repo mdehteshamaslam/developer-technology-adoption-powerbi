@@ -1,0 +1,68 @@
+{
+  "publisher": "Stack Overflow / Stack Exchange, Annual Developer Survey 2025",
+  "source_page": "https://survey.stackoverflow.co/2025/technology",
+  "methodology": "https://survey.stackoverflow.co/2025/methodology",
+  "archive": "https://github.com/StackExchange/Survey/tree/main/packages/archive/2025",
+  "source_csv_url": "https://media.githubusercontent.com/media/StackExchange/Survey/main/packages/archive/2025/results.csv",
+  "source_pointer_url": "https://raw.githubusercontent.com/StackExchange/Survey/main/packages/archive/2025/results.csv",
+  "source_schema_url": "https://media.githubusercontent.com/media/StackExchange/Survey/main/packages/archive/2025/schema.csv",
+  "schema_pointer_url": "https://raw.githubusercontent.com/StackExchange/Survey/main/packages/archive/2025/schema.csv",
+  "retrieved_date_IST": "2026-12-25",
+  "source_sha256": "2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa",
+  "source_bytes": 140893245,
+  "source_schema_sha256": "1d24951e04eab46c6f9fecef6ce8e6b32a0a14a3f0eecdcf62f70833a74b3ff8",
+  "source_schema_bytes": 30403,
+  "source_rows": 49191,
+  "source_columns": 172,
+  "unique_response_ids": 49191,
+  "missing_ids": 0,
+  "duplicate_ids": 0,
+  "exact_duplicate_rows": 0,
+  "malformed_rows": 0,
+  "cohort_counts": {
+    "Other professional developers": 14400,
+    "Back-end professionals": 6252,
+    "Front-end professionals": 1793,
+    "Full-stack professionals": 11785,
+    "Data & AI professionals": 2113,
+    "Other respondents": 11724,
+    "Platform & DevOps professionals": 1124
+  },
+  "category_validation": {
+    "Languages": {
+      "duplicate_tokens_removed": 0,
+      "tokens_trimmed": 0,
+      "empty_tokens_removed": 0,
+      "want_only_rows": 0,
+      "choice_missing_with_selections": 640,
+      "choice_no_with_selections": 0
+    },
+    "Databases": {
+      "duplicate_tokens_removed": 0,
+      "tokens_trimmed": 0,
+      "empty_tokens_removed": 0,
+      "want_only_rows": 0,
+      "choice_missing_with_selections": 430,
+      "choice_no_with_selections": 0
+    },
+    "Cloud & infrastructure": {
+      "duplicate_tokens_removed": 0,
+      "tokens_trimmed": 0,
+      "empty_tokens_removed": 0,
+      "want_only_rows": 0,
+      "choice_missing_with_selections": 689,
+      "choice_no_with_selections": 0
+    }
+  },
+  "raw_aggregate_hashes": {
+    "coverage_extract.csv": "504098841a9ef0d652db55fc9cc8ba5ea31c86b548578c1c969f153bc9fb2fbc",
+    "technology_extract.csv": "141aa856e1cf139249394ec989d1013c94c3d4dc29c5fc636f30e6688bbad6bb"
+  },
+  "license": "ODbL 1.0 for data/database and DbCL 1.0 for individual contents. Attribution and share alike retained.",
+  "license_urls": [
+    "https://opendatacommons.org/licenses/odbl/1-0/",
+    "https://opendatacommons.org/licenses/dbcl/1-0/"
+  ],
+  "privacy": "The full 140 MB source is verified and analyzed locally and not redistributed (metadata/free text, compensation, demographics and identifiers are unnecessary). The published raw folder holds the official questionnaire schema, exact source hashes and two non-identifying aggregate extracts. No source respondent ID, individual response, free text or location is released.",
+  "methodology_note": "The archived CSV has 49,191 unique rows; published methodology page describes 49,009 responses used on the site. This project uses the archived CSV scope and its independent paired-answer rules, not the published charts; discrepancy is not resolved."
+}

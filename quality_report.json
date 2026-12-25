@@ -1,0 +1,181 @@
+{
+  "source_rows": 49191,
+  "source_duplicate_ids": 0,
+  "source_exact_duplicates": 0,
+  "source_malformed_rows": 0,
+  "coverage_fact_rows": 21,
+  "technology_fact_rows": 798,
+  "distinct_category_technology_pairs": 114,
+  "duplicate_fact_keys": 0,
+  "null_aggregate_values": 0,
+  "orphan_keys": 0,
+  "source_status": {
+    "Languages": {
+      "duplicate_tokens_removed": 0,
+      "tokens_trimmed": 0,
+      "empty_tokens_removed": 0,
+      "want_only_rows": 0,
+      "choice_missing_with_selections": 640,
+      "choice_no_with_selections": 0
+    },
+    "Databases": {
+      "duplicate_tokens_removed": 0,
+      "tokens_trimmed": 0,
+      "empty_tokens_removed": 0,
+      "want_only_rows": 0,
+      "choice_missing_with_selections": 430,
+      "choice_no_with_selections": 0
+    },
+    "Cloud & infrastructure": {
+      "duplicate_tokens_removed": 0,
+      "tokens_trimmed": 0,
+      "empty_tokens_removed": 0,
+      "want_only_rows": 0,
+      "choice_missing_with_selections": 689,
+      "choice_no_with_selections": 0
+    }
+  },
+  "category_totals": {
+    "Languages": {
+      "Respondents": 49191,
+      "Paired": 27079,
+      "CoverageRate": 0.5504868776808766,
+      "HaveAnswered": 31671,
+      "WantAnswered": 27079,
+      "Technologies": 42,
+      "TopUsed": {
+        "Technology": "JavaScript",
+        "Used": 17896,
+        "Wanted": 10581,
+        "Both": 9822,
+        "NewInterest": 759,
+        "UsedOnly": 8074,
+        "UsedRate": 0.6608811255954798,
+        "WantedRate": 0.3907455962184719,
+        "NewInterestRate": 0.028029100040621886,
+        "ContinuationRate": 0.5488377291014752,
+        "GapPP": -27.0135529377008
+      },
+      "TopWanted": {
+        "Technology": "Python",
+        "Used": 15869,
+        "Wanted": 12419,
+        "Both": 10385,
+        "NewInterest": 2034,
+        "UsedOnly": 5484,
+        "UsedRate": 0.586026071863806,
+        "WantedRate": 0.458621071679161,
+        "NewInterestRate": 0.07511355663059936,
+        "ContinuationRate": 0.6544205684038061,
+        "GapPP": -12.740500018464493
+      },
+      "TopNewInterest": {
+        "Technology": "Rust",
+        "Used": 4264,
+        "Wanted": 9262,
+        "Both": 3423,
+        "NewInterest": 5839,
+        "UsedOnly": 841,
+        "UsedRate": 0.15746519443110898,
+        "WantedRate": 0.34203626426382067,
+        "NewInterestRate": 0.21562834668931644,
+        "ContinuationRate": 0.8027673545966229,
+        "GapPP": 18.45710698327117
+      }
+    },
+    "Databases": {
+      "Respondents": 49191,
+      "Paired": 19733,
+      "CoverageRate": 0.4011506169827814,
+      "HaveAnswered": 25550,
+      "WantAnswered": 19733,
+      "Technologies": 30,
+      "TopUsed": {
+        "Technology": "PostgreSQL",
+        "Used": 11528,
+        "Wanted": 11863,
+        "Both": 9509,
+        "NewInterest": 2354,
+        "UsedOnly": 2019,
+        "UsedRate": 0.5841990574165105,
+        "WantedRate": 0.6011756955353975,
+        "NewInterestRate": 0.11929255561749354,
+        "ContinuationRate": 0.8248612074947953,
+        "GapPP": 1.6976638118887144
+      },
+      "TopWanted": {
+        "Technology": "PostgreSQL",
+        "Used": 11528,
+        "Wanted": 11863,
+        "Both": 9509,
+        "NewInterest": 2354,
+        "UsedOnly": 2019,
+        "UsedRate": 0.5841990574165105,
+        "WantedRate": 0.6011756955353975,
+        "NewInterestRate": 0.11929255561749354,
+        "ContinuationRate": 0.8248612074947953,
+        "GapPP": 1.6976638118887144
+      },
+      "TopNewInterest": {
+        "Technology": "PostgreSQL",
+        "Used": 11528,
+        "Wanted": 11863,
+        "Both": 9509,
+        "NewInterest": 2354,
+        "UsedOnly": 2019,
+        "UsedRate": 0.5841990574165105,
+        "WantedRate": 0.6011756955353975,
+        "NewInterestRate": 0.11929255561749354,
+        "ContinuationRate": 0.8248612074947953,
+        "GapPP": 1.6976638118887144
+      }
+    },
+    "Cloud & infrastructure": {
+      "Respondents": 49191,
+      "Paired": 19415,
+      "CoverageRate": 0.39468601980037,
+      "HaveAnswered": 24258,
+      "WantAnswered": 19415,
+      "Technologies": 42,
+      "TopUsed": {
+        "Technology": "Docker",
+        "Used": 14196,
+        "Wanted": 12243,
+        "Both": 11069,
+        "NewInterest": 1174,
+        "UsedOnly": 3127,
+        "UsedRate": 0.7311872263713624,
+        "WantedRate": 0.6305949008498584,
+        "NewInterestRate": 0.06046870976049446,
+        "ContinuationRate": 0.7797266835728374,
+        "GapPP": -10.0592325521504
+      },
+      "TopWanted": {
+        "Technology": "Docker",
+        "Used": 14196,
+        "Wanted": 12243,
+        "Both": 11069,
+        "NewInterest": 1174,
+        "UsedOnly": 3127,
+        "UsedRate": 0.7311872263713624,
+        "WantedRate": 0.6305949008498584,
+        "NewInterestRate": 0.06046870976049446,
+        "ContinuationRate": 0.7797266835728374,
+        "GapPP": -10.0592325521504
+      },
+      "TopNewInterest": {
+        "Technology": "Kubernetes",
+        "Used": 5520,
+        "Wanted": 6772,
+        "Both": 4057,
+        "NewInterest": 2715,
+        "UsedOnly": 1463,
+        "UsedRate": 0.28431625032191604,
+        "WantedRate": 0.3488024723152202,
+        "NewInterestRate": 0.13984032964202936,
+        "ContinuationRate": 0.734963768115942,
+        "GapPP": 6.448622199330415
+      }
+    }
+  }
+}

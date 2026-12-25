@@ -1,0 +1,94 @@
+// Use each definition as a separate measure. Domain slicer must be single-select.
+// Count measures are meaningful only for one technology in one domain.
+Scoped Archive Respondents =
+IF ( HASONEVALUE ( DimCategory[CategoryKey] ), SUM ( FactCoverage[Respondents] ) )
+
+Paired Respondents =
+IF ( HASONEVALUE ( DimCategory[CategoryKey] ), SUM ( FactCoverage[Paired] ) )
+
+Have List Respondents =
+IF ( HASONEVALUE ( DimCategory[CategoryKey] ), SUM ( FactCoverage[HaveAnswered] ) )
+
+Want List Respondents =
+IF ( HASONEVALUE ( DimCategory[CategoryKey] ), SUM ( FactCoverage[WantAnswered] ) )
+
+Outside Paired Base =
+[Scoped Archive Respondents] - [Paired Respondents]
+
+Paired Coverage Rate =
+DIVIDE ( [Paired Respondents], [Scoped Archive Respondents] )
+
+Used Count =
+IF (
+    HASONEVALUE ( DimCategory[CategoryKey] ) && HASONEVALUE ( DimTechnology[TechnologyKey] ),
+    SUM ( FactTechnology[UsedCount] )
+)
+
+Wanted Count =
+IF (
+    HASONEVALUE ( DimCategory[CategoryKey] ) && HASONEVALUE ( DimTechnology[TechnologyKey] ),
+    SUM ( FactTechnology[WantedCount] )
+)
+
+Both Count =
+IF (
+    HASONEVALUE ( DimCategory[CategoryKey] ) && HASONEVALUE ( DimTechnology[TechnologyKey] ),
+    SUM ( FactTechnology[BothCount] )
+)
+
+New Interest Count =
+IF (
+    HASONEVALUE ( DimCategory[CategoryKey] ) && HASONEVALUE ( DimTechnology[TechnologyKey] ),
+    SUM ( FactTechnology[NewInterestCount] )
+)
+
+Used Only Count =
+IF (
+    HASONEVALUE ( DimCategory[CategoryKey] ) && HASONEVALUE ( DimTechnology[TechnologyKey] ),
+    SUM ( FactTechnology[UsedOnlyCount] )
+)
+
+Used Rate =
+DIVIDE ( [Used Count], [Paired Respondents] )
+
+Wanted Rate =
+DIVIDE ( [Wanted Count], [Paired Respondents] )
+
+New Interest Rate =
+DIVIDE ( [New Interest Count], [Paired Respondents] )
+
+Net Gap PP =
+IF ( NOT ISBLANK ( [Used Rate] ) && NOT ISBLANK ( [Wanted Rate] ), 100 * ( [Wanted Rate] - [Used Rate] ) )
+
+Continuation Rate =
+DIVIDE ( [Both Count], [Used Count] )
+
+Continuation Eligible =
+IF ( [Used Count] >= 100, [Continuation Rate] )
+
+Top Used Technology =
+VAR Ranked =
+    FILTER (
+        ADDCOLUMNS ( VALUES ( DimTechnology[TechnologyKey] ), "Score", [Used Count] ),
+        NOT ISBLANK ( [Score] )
+    )
+VAR Winner = TOPN ( 1, Ranked, [Score], DESC, DimTechnology[TechnologyKey], ASC )
+RETURN MAXX ( Winner, CALCULATE ( SELECTEDVALUE ( DimTechnology[Technology] ) ) )
+
+Top Wanted Technology =
+VAR Ranked =
+    FILTER (
+        ADDCOLUMNS ( VALUES ( DimTechnology[TechnologyKey] ), "Score", [Wanted Count] ),
+        NOT ISBLANK ( [Score] )
+    )
+VAR Winner = TOPN ( 1, Ranked, [Score], DESC, DimTechnology[TechnologyKey], ASC )
+RETURN MAXX ( Winner, CALCULATE ( SELECTEDVALUE ( DimTechnology[Technology] ) ) )
+
+Top New Interest Technology =
+VAR Ranked =
+    FILTER (
+        ADDCOLUMNS ( VALUES ( DimTechnology[TechnologyKey] ), "Score", [New Interest Count] ),
+        NOT ISBLANK ( [Score] )
+    )
+VAR Winner = TOPN ( 1, Ranked, [Score], DESC, DimTechnology[TechnologyKey], ASC )
+RETURN MAXX ( Winner, CALCULATE ( SELECTEDVALUE ( DimTechnology[Technology] ) ) )

@@ -1,0 +1,13 @@
+Field,SourceRows,BlankOrNA,DistinctNonblank,LeadingTrailingWhitespace
+ResponseId,49191,0,49191,0
+MainBranch,49191,0,6,0
+DevType,49191,5511,32,0
+LanguageChoice,49191,16977,2,0
+LanguageHaveWorkedWith,49191,17520,15478,0
+LanguageWantToWorkWith,49191,22112,13740,0
+DatabaseChoice,49191,17503,2,0
+DatabaseHaveWorkedWith,49191,23641,6670,0
+DatabaseWantToWorkWith,49191,29458,5478,0
+PlatformChoice,49191,17929,2,0
+PlatformHaveWorkedWith,49191,24933,18802,0
+PlatformWantToWorkWith,49191,29776,13343,0

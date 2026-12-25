@@ -1,0 +1,3 @@
+PASS: all 798 technology rows and 21 coverage rows reconcile exactly to extraction; every join, intersection, weighted count and snapshot KPI checked.
+PASS: independent source CSV recount matched all 114 category/technology totals and three domain paired denominators.
+PASS: baseline, domain filter, cohort filter, focus, ranking, empty search and reset.

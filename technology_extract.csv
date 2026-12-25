@@ -1,0 +1,799 @@
+Category,Cohort,Technology,Used,Wanted,Both
+Languages,Data & AI professionals,Ada,17,27,6
+Languages,Data & AI professionals,Assembly,70,61,29
+Languages,Data & AI professionals,Bash/Shell (all shells),703,443,426
+Languages,Data & AI professionals,C,189,182,89
+Languages,Data & AI professionals,C#,223,163,114
+Languages,Data & AI professionals,C++,265,238,136
+Languages,Data & AI professionals,COBOL,17,29,5
+Languages,Data & AI professionals,Dart,42,55,15
+Languages,Data & AI professionals,Delphi,25,34,14
+Languages,Data & AI professionals,Elixir,18,71,11
+Languages,Data & AI professionals,Erlang,14,41,5
+Languages,Data & AI professionals,F#,20,41,7
+Languages,Data & AI professionals,Fortran,32,34,12
+Languages,Data & AI professionals,GDScript,26,35,14
+Languages,Data & AI professionals,Gleam,12,34,8
+Languages,Data & AI professionals,Go,186,311,94
+Languages,Data & AI professionals,Groovy,37,22,10
+Languages,Data & AI professionals,HTML/CSS,573,300,275
+Languages,Data & AI professionals,Java,286,162,123
+Languages,Data & AI professionals,JavaScript,588,325,271
+Languages,Data & AI professionals,Kotlin,70,98,36
+Languages,Data & AI professionals,Lisp,29,68,21
+Languages,Data & AI professionals,Lua,83,82,43
+Languages,Data & AI professionals,MATLAB,76,38,17
+Languages,Data & AI professionals,MicroPython,27,57,9
+Languages,Data & AI professionals,Mojo,10,75,6
+Languages,Data & AI professionals,OCaml,12,38,6
+Languages,Data & AI professionals,Perl,37,32,8
+Languages,Data & AI professionals,PHP,98,62,37
+Languages,Data & AI professionals,PowerShell,272,132,106
+Languages,Data & AI professionals,Prolog,17,19,3
+Languages,Data & AI professionals,Python,1141,922,882
+Languages,Data & AI professionals,R,195,175,101
+Languages,Data & AI professionals,Ruby,46,45,16
+Languages,Data & AI professionals,Rust,173,477,134
+Languages,Data & AI professionals,Scala,102,127,57
+Languages,Data & AI professionals,SQL,897,645,620
+Languages,Data & AI professionals,Swift,33,60,15
+Languages,Data & AI professionals,TypeScript,329,278,191
+Languages,Data & AI professionals,VBA,74,28,22
+Languages,Data & AI professionals,Visual Basic (.Net),43,29,16
+Languages,Data & AI professionals,Zig,19,97,14
+Languages,Full-stack professionals,Ada,39,53,15
+Languages,Full-stack professionals,Assembly,239,315,108
+Languages,Full-stack professionals,Bash/Shell (all shells),3499,2186,2074
+Languages,Full-stack professionals,C,989,804,452
+Languages,Full-stack professionals,C#,2656,2176,1859
+Languages,Full-stack professionals,C++,1102,935,508
+Languages,Full-stack professionals,COBOL,37,60,9
+Languages,Full-stack professionals,Dart,502,501,282
+Languages,Full-stack professionals,Delphi,145,85,65
+Languages,Full-stack professionals,Elixir,239,570,197
+Languages,Full-stack professionals,Erlang,105,219,65
+Languages,Full-stack professionals,F#,72,247,45
+Languages,Full-stack professionals,Fortran,39,45,8
+Languages,Full-stack professionals,GDScript,227,265,149
+Languages,Full-stack professionals,Gleam,76,274,63
+Languages,Full-stack professionals,Go,1184,2226,798
+Languages,Full-stack professionals,Groovy,291,125,95
+Languages,Full-stack professionals,HTML/CSS,6170,4164,4145
+Languages,Full-stack professionals,Java,2187,1379,1077
+Languages,Full-stack professionals,JavaScript,6475,3938,3889
+Languages,Full-stack professionals,Kotlin,735,1058,404
+Languages,Full-stack professionals,Lisp,120,218,81
+Languages,Full-stack professionals,Lua,651,574,341
+Languages,Full-stack professionals,MATLAB,124,65,18
+Languages,Full-stack professionals,MicroPython,94,138,44
+Languages,Full-stack professionals,Mojo,14,97,5
+Languages,Full-stack professionals,OCaml,45,174,23
+Languages,Full-stack professionals,Perl,221,138,86
+Languages,Full-stack professionals,PHP,2009,1100,994
+Languages,Full-stack professionals,PowerShell,1858,872,796
+Languages,Full-stack professionals,Prolog,40,67,11
+Languages,Full-stack professionals,Python,3635,2860,2172
+Languages,Full-stack professionals,R,158,181,52
+Languages,Full-stack professionals,Ruby,617,525,358
+Languages,Full-stack professionals,Rust,958,2312,752
+Languages,Full-stack professionals,Scala,111,173,48
+Languages,Full-stack professionals,SQL,5425,3808,3716
+Languages,Full-stack professionals,Swift,311,507,170
+Languages,Full-stack professionals,TypeScript,4890,4126,3554
+Languages,Full-stack professionals,VBA,258,62,44
+Languages,Full-stack professionals,Visual Basic (.Net),389,136,91
+Languages,Full-stack professionals,Zig,115,606,79
+Languages,Back-end professionals,Ada,16,34,6
+Languages,Back-end professionals,Assembly,146,183,71
+Languages,Back-end professionals,Bash/Shell (all shells),2060,1200,1156
+Languages,Back-end professionals,C,537,463,258
+Languages,Back-end professionals,C#,957,796,696
+Languages,Back-end professionals,C++,637,546,344
+Languages,Back-end professionals,COBOL,34,30,13
+Languages,Back-end professionals,Dart,151,124,63
+Languages,Back-end professionals,Delphi,40,22,16
+Languages,Back-end professionals,Elixir,167,359,126
+Languages,Back-end professionals,Erlang,73,156,42
+Languages,Back-end professionals,F#,48,143,33
+Languages,Back-end professionals,Fortran,21,15,5
+Languages,Back-end professionals,GDScript,93,105,56
+Languages,Back-end professionals,Gleam,46,187,41
+Languages,Back-end professionals,Go,979,1368,663
+Languages,Back-end professionals,Groovy,256,97,86
+Languages,Back-end professionals,HTML/CSS,1844,950,883
+Languages,Back-end professionals,Java,1483,984,863
+Languages,Back-end professionals,JavaScript,2229,1109,975
+Languages,Back-end professionals,Kotlin,470,617,299
+Languages,Back-end professionals,Lisp,94,136,63
+Languages,Back-end professionals,Lua,347,282,169
+Languages,Back-end professionals,MATLAB,47,22,11
+Languages,Back-end professionals,MicroPython,53,63,25
+Languages,Back-end professionals,Mojo,9,53,6
+Languages,Back-end professionals,OCaml,43,132,33
+Languages,Back-end professionals,Perl,136,68,48
+Languages,Back-end professionals,PHP,620,365,326
+Languages,Back-end professionals,PowerShell,724,289,265
+Languages,Back-end professionals,Prolog,31,43,11
+Languages,Back-end professionals,Python,2158,1595,1316
+Languages,Back-end professionals,R,70,69,16
+Languages,Back-end professionals,Ruby,286,225,164
+Languages,Back-end professionals,Rust,665,1392,552
+Languages,Back-end professionals,Scala,197,186,95
+Languages,Back-end professionals,SQL,2568,1772,1732
+Languages,Back-end professionals,Swift,81,151,49
+Languages,Back-end professionals,TypeScript,1497,1132,845
+Languages,Back-end professionals,VBA,54,12,7
+Languages,Back-end professionals,Visual Basic (.Net),96,32,23
+Languages,Back-end professionals,Zig,90,377,69
+Languages,Front-end professionals,Ada,6,4,2
+Languages,Front-end professionals,Assembly,19,29,6
+Languages,Front-end professionals,Bash/Shell (all shells),332,195,182
+Languages,Front-end professionals,C,60,52,18
+Languages,Front-end professionals,C#,122,117,64
+Languages,Front-end professionals,C++,75,79,26
+Languages,Front-end professionals,COBOL,2,7,0
+Languages,Front-end professionals,Dart,62,66,35
+Languages,Front-end professionals,Delphi,5,7,2
+Languages,Front-end professionals,Elixir,9,39,4
+Languages,Front-end professionals,Erlang,6,21,3
+Languages,Front-end professionals,F#,3,11,1
+Languages,Front-end professionals,Fortran,2,1,0
+Languages,Front-end professionals,GDScript,32,29,23
+Languages,Front-end professionals,Gleam,9,24,8
+Languages,Front-end professionals,Go,81,241,52
+Languages,Front-end professionals,Groovy,19,9,6
+Languages,Front-end professionals,HTML/CSS,933,708,706
+Languages,Front-end professionals,Java,156,111,64
+Languages,Front-end professionals,JavaScript,1007,716,711
+Languages,Front-end professionals,Kotlin,60,92,37
+Languages,Front-end professionals,Lisp,10,17,6
+Languages,Front-end professionals,Lua,53,61,30
+Languages,Front-end professionals,MATLAB,13,9,1
+Languages,Front-end professionals,MicroPython,5,12,4
+Languages,Front-end professionals,Mojo,0,6,0
+Languages,Front-end professionals,OCaml,2,10,1
+Languages,Front-end professionals,Perl,6,4,2
+Languages,Front-end professionals,PHP,177,108,69
+Languages,Front-end professionals,PowerShell,111,57,43
+Languages,Front-end professionals,Prolog,3,2,0
+Languages,Front-end professionals,Python,292,342,175
+Languages,Front-end professionals,R,14,19,7
+Languages,Front-end professionals,Ruby,44,45,17
+Languages,Front-end professionals,Rust,66,220,54
+Languages,Front-end professionals,Scala,3,7,1
+Languages,Front-end professionals,SQL,315,270,184
+Languages,Front-end professionals,Swift,43,75,28
+Languages,Front-end professionals,TypeScript,883,756,698
+Languages,Front-end professionals,VBA,13,3,3
+Languages,Front-end professionals,Visual Basic (.Net),24,10,5
+Languages,Front-end professionals,Zig,1,38,1
+Languages,Platform & DevOps professionals,Ada,9,16,7
+Languages,Platform & DevOps professionals,Assembly,40,44,23
+Languages,Platform & DevOps professionals,Bash/Shell (all shells),553,368,365
+Languages,Platform & DevOps professionals,C,129,89,55
+Languages,Platform & DevOps professionals,C#,165,102,78
+Languages,Platform & DevOps professionals,C++,142,93,62
+Languages,Platform & DevOps professionals,COBOL,7,10,3
+Languages,Platform & DevOps professionals,Dart,29,18,9
+Languages,Platform & DevOps professionals,Delphi,15,7,5
+Languages,Platform & DevOps professionals,Elixir,28,60,18
+Languages,Platform & DevOps professionals,Erlang,15,26,7
+Languages,Platform & DevOps professionals,F#,12,19,7
+Languages,Platform & DevOps professionals,Fortran,9,6,4
+Languages,Platform & DevOps professionals,GDScript,28,30,24
+Languages,Platform & DevOps professionals,Gleam,9,28,9
+Languages,Platform & DevOps professionals,Go,334,362,231
+Languages,Platform & DevOps professionals,Groovy,105,30,26
+Languages,Platform & DevOps professionals,HTML/CSS,389,219,206
+Languages,Platform & DevOps professionals,Java,232,112,93
+Languages,Platform & DevOps professionals,JavaScript,425,205,186
+Languages,Platform & DevOps professionals,Kotlin,78,91,43
+Languages,Platform & DevOps professionals,Lisp,26,39,16
+Languages,Platform & DevOps professionals,Lua,106,92,58
+Languages,Platform & DevOps professionals,MATLAB,14,8,5
+Languages,Platform & DevOps professionals,MicroPython,13,13,6
+Languages,Platform & DevOps professionals,Mojo,5,13,3
+Languages,Platform & DevOps professionals,OCaml,10,25,6
+Languages,Platform & DevOps professionals,Perl,41,24,17
+Languages,Platform & DevOps professionals,PHP,141,52,48
+Languages,Platform & DevOps professionals,PowerShell,214,90,81
+Languages,Platform & DevOps professionals,Prolog,7,6,3
+Languages,Platform & DevOps professionals,Python,557,396,366
+Languages,Platform & DevOps professionals,R,23,16,8
+Languages,Platform & DevOps professionals,Ruby,93,48,30
+Languages,Platform & DevOps professionals,Rust,156,312,119
+Languages,Platform & DevOps professionals,Scala,25,25,7
+Languages,Platform & DevOps professionals,SQL,440,259,250
+Languages,Platform & DevOps professionals,Swift,23,33,10
+Languages,Platform & DevOps professionals,TypeScript,336,238,193
+Languages,Platform & DevOps professionals,VBA,16,4,3
+Languages,Platform & DevOps professionals,Visual Basic (.Net),24,6,4
+Languages,Platform & DevOps professionals,Zig,27,97,18
+Languages,Other professional developers,Ada,103,144,68
+Languages,Other professional developers,Assembly,705,679,425
+Languages,Other professional developers,Bash/Shell (all shells),3361,2075,2004
+Languages,Other professional developers,C,2176,1436,1209
+Languages,Other professional developers,C#,2120,1661,1437
+Languages,Other professional developers,C++,2398,1785,1449
+Languages,Other professional developers,COBOL,60,70,18
+Languages,Other professional developers,Dart,536,501,332
+Languages,Other professional developers,Delphi,285,225,192
+Languages,Other professional developers,Elixir,164,363,127
+Languages,Other professional developers,Erlang,105,242,69
+Languages,Other professional developers,F#,100,227,63
+Languages,Other professional developers,Fortran,90,76,32
+Languages,Other professional developers,GDScript,241,237,148
+Languages,Other professional developers,Gleam,71,183,55
+Languages,Other professional developers,Go,996,1475,611
+Languages,Other professional developers,Groovy,377,137,103
+Languages,Other professional developers,HTML/CSS,3453,2025,1942
+Languages,Other professional developers,Java,1927,1089,898
+Languages,Other professional developers,JavaScript,3781,2086,1921
+Languages,Other professional developers,Kotlin,1015,1071,639
+Languages,Other professional developers,Lisp,157,262,105
+Languages,Other professional developers,Lua,663,562,336
+Languages,Other professional developers,MATLAB,300,131,83
+Languages,Other professional developers,MicroPython,163,213,99
+Languages,Other professional developers,Mojo,29,135,22
+Languages,Other professional developers,OCaml,83,210,59
+Languages,Other professional developers,Perl,274,149,100
+Languages,Other professional developers,PHP,923,458,377
+Languages,Other professional developers,PowerShell,1641,750,679
+Languages,Other professional developers,Prolog,76,100,33
+Languages,Other professional developers,Python,3952,2934,2567
+Languages,Other professional developers,R,252,222,98
+Languages,Other professional developers,Ruby,382,292,176
+Languages,Other professional developers,Rust,1211,2440,983
+Languages,Other professional developers,Scala,158,183,68
+Languages,Other professional developers,SQL,3380,2296,2153
+Languages,Other professional developers,Swift,684,735,459
+Languages,Other professional developers,TypeScript,2498,2000,1569
+Languages,Other professional developers,VBA,255,99,79
+Languages,Other professional developers,Visual Basic (.Net),272,111,83
+Languages,Other professional developers,Zig,167,609,129
+Languages,Other respondents,Ada,146,233,74
+Languages,Other respondents,Assembly,720,843,356
+Languages,Other respondents,Bash/Shell (all shells),2946,2195,1973
+Languages,Other respondents,C,1975,1522,1062
+Languages,Other respondents,C#,1202,1102,687
+Languages,Other respondents,C++,1799,1567,964
+Languages,Other respondents,COBOL,99,197,39
+Languages,Other respondents,Dart,316,388,151
+Languages,Other respondents,Delphi,142,183,73
+Languages,Other respondents,Elixir,132,356,75
+Languages,Other respondents,Erlang,82,251,42
+Languages,Other respondents,F#,92,220,44
+Languages,Other respondents,Fortran,176,220,70
+Languages,Other respondents,GDScript,317,371,191
+Languages,Other respondents,Gleam,99,242,67
+Languages,Other respondents,Go,795,1431,497
+Languages,Other respondents,Groovy,183,186,73
+Languages,Other respondents,HTML/CSS,3526,2295,2113
+Languages,Other respondents,Java,1736,1144,794
+Languages,Other respondents,JavaScript,3391,2202,1869
+Languages,Other respondents,Kotlin,491,759,286
+Languages,Other respondents,Lisp,237,396,145
+Languages,Other respondents,Lua,705,736,390
+Languages,Other respondents,MATLAB,489,344,160
+Languages,Other respondents,MicroPython,257,335,134
+Languages,Other respondents,Mojo,54,193,30
+Languages,Other respondents,OCaml,131,275,61
+Languages,Other respondents,Perl,288,286,134
+Languages,Other respondents,PHP,1028,728,479
+Languages,Other respondents,PowerShell,1383,824,643
+Languages,Other respondents,Prolog,113,177,50
+Languages,Other respondents,Python,4134,3370,2907
+Languages,Other respondents,R,641,626,339
+Languages,Other respondents,Ruby,300,407,146
+Languages,Other respondents,Rust,1035,2109,829
+Languages,Other respondents,Scala,121,223,57
+Languages,Other respondents,SQL,2911,2207,1849
+Languages,Other respondents,Swift,259,472,161
+Languages,Other respondents,TypeScript,1549,1569,993
+Languages,Other respondents,VBA,426,273,169
+Languages,Other respondents,Visual Basic (.Net),307,253,123
+Languages,Other respondents,Zig,191,591,127
+Databases,Data & AI professionals,Amazon Redshift,82,97,37
+Databases,Data & AI professionals,BigQuery,192,210,118
+Databases,Data & AI professionals,Cassandra,45,71,14
+Databases,Data & AI professionals,Clickhouse,61,96,41
+Databases,Data & AI professionals,Cloud Firestore,51,48,23
+Databases,Data & AI professionals,Cockroachdb,9,40,4
+Databases,Data & AI professionals,Cosmos DB,54,57,23
+Databases,Data & AI professionals,Databricks SQL,175,213,111
+Databases,Data & AI professionals,Datomic,9,16,5
+Databases,Data & AI professionals,DuckDB,153,279,119
+Databases,Data & AI professionals,Dynamodb,108,96,53
+Databases,Data & AI professionals,Elasticsearch,163,156,76
+Databases,Data & AI professionals,Firebase Realtime Database,31,45,13
+Databases,Data & AI professionals,H2,19,13,7
+Databases,Data & AI professionals,IBM DB2,28,23,8
+Databases,Data & AI professionals,InfluxDB,31,36,19
+Databases,Data & AI professionals,MariaDB,143,90,60
+Databases,Data & AI professionals,Microsoft Access,62,24,17
+Databases,Data & AI professionals,Microsoft SQL Server,352,179,161
+Databases,Data & AI professionals,MongoDB,241,203,129
+Databases,Data & AI professionals,MySQL,349,198,170
+Databases,Data & AI professionals,Neo4J,78,109,43
+Databases,Data & AI professionals,Oracle,139,84,62
+Databases,Data & AI professionals,Pocketbase,9,15,5
+Databases,Data & AI professionals,PostgreSQL,655,629,522
+Databases,Data & AI professionals,Redis,216,237,134
+Databases,Data & AI professionals,Snowflake,158,208,98
+Databases,Data & AI professionals,SQLite,378,295,243
+Databases,Data & AI professionals,Supabase,63,81,36
+Databases,Data & AI professionals,Valkey,16,39,13
+Databases,Full-stack professionals,Amazon Redshift,74,139,26
+Databases,Full-stack professionals,BigQuery,275,321,127
+Databases,Full-stack professionals,Cassandra,134,356,50
+Databases,Full-stack professionals,Clickhouse,100,172,60
+Databases,Full-stack professionals,Cloud Firestore,364,280,172
+Databases,Full-stack professionals,Cockroachdb,34,175,15
+Databases,Full-stack professionals,Cosmos DB,283,291,124
+Databases,Full-stack professionals,Databricks SQL,96,133,43
+Databases,Full-stack professionals,Datomic,22,64,10
+Databases,Full-stack professionals,DuckDB,117,297,82
+Databases,Full-stack professionals,Dynamodb,601,498,285
+Databases,Full-stack professionals,Elasticsearch,1028,1062,521
+Databases,Full-stack professionals,Firebase Realtime Database,306,297,134
+Databases,Full-stack professionals,H2,333,188,153
+Databases,Full-stack professionals,IBM DB2,128,57,37
+Databases,Full-stack professionals,InfluxDB,184,182,93
+Databases,Full-stack professionals,MariaDB,1672,1167,1014
+Databases,Full-stack professionals,Microsoft Access,213,55,32
+Databases,Full-stack professionals,Microsoft SQL Server,2307,1464,1381
+Databases,Full-stack professionals,MongoDB,1663,1503,986
+Databases,Full-stack professionals,MySQL,2780,1721,1593
+Databases,Full-stack professionals,Neo4J,108,232,53
+Databases,Full-stack professionals,Oracle,642,342,247
+Databases,Full-stack professionals,Pocketbase,58,117,38
+Databases,Full-stack professionals,PostgreSQL,3852,3995,3198
+Databases,Full-stack professionals,Redis,2042,2140,1418
+Databases,Full-stack professionals,Snowflake,184,208,82
+Databases,Full-stack professionals,SQLite,2416,2274,1761
+Databases,Full-stack professionals,Supabase,486,608,284
+Databases,Full-stack professionals,Valkey,119,340,92
+Databases,Back-end professionals,Amazon Redshift,61,86,18
+Databases,Back-end professionals,BigQuery,254,222,123
+Databases,Back-end professionals,Cassandra,142,254,57
+Databases,Back-end professionals,Clickhouse,135,211,86
+Databases,Back-end professionals,Cloud Firestore,131,82,49
+Databases,Back-end professionals,Cockroachdb,35,118,14
+Databases,Back-end professionals,Cosmos DB,160,172,87
+Databases,Back-end professionals,Databricks SQL,94,104,32
+Databases,Back-end professionals,Datomic,10,42,6
+Databases,Back-end professionals,DuckDB,96,219,69
+Databases,Back-end professionals,Dynamodb,469,366,229
+Databases,Back-end professionals,Elasticsearch,793,722,410
+Databases,Back-end professionals,Firebase Realtime Database,75,85,26
+Databases,Back-end professionals,H2,291,145,125
+Databases,Back-end professionals,IBM DB2,71,38,28
+Databases,Back-end professionals,InfluxDB,123,108,57
+Databases,Back-end professionals,MariaDB,635,419,349
+Databases,Back-end professionals,Microsoft Access,52,14,9
+Databases,Back-end professionals,Microsoft SQL Server,795,499,462
+Databases,Back-end professionals,MongoDB,814,748,487
+Databases,Back-end professionals,MySQL,1266,777,706
+Databases,Back-end professionals,Neo4J,69,163,31
+Databases,Back-end professionals,Oracle,338,183,146
+Databases,Back-end professionals,Pocketbase,11,26,3
+Databases,Back-end professionals,PostgreSQL,2202,2241,1879
+Databases,Back-end professionals,Redis,1468,1358,1041
+Databases,Back-end professionals,Snowflake,154,145,62
+Databases,Back-end professionals,SQLite,1082,980,754
+Databases,Back-end professionals,Supabase,114,152,59
+Databases,Back-end professionals,Valkey,107,242,87
+Databases,Front-end professionals,Amazon Redshift,2,7,1
+Databases,Front-end professionals,BigQuery,21,22,11
+Databases,Front-end professionals,Cassandra,3,17,1
+Databases,Front-end professionals,Clickhouse,2,9,1
+Databases,Front-end professionals,Cloud Firestore,58,43,32
+Databases,Front-end professionals,Cockroachdb,3,6,1
+Databases,Front-end professionals,Cosmos DB,13,12,6
+Databases,Front-end professionals,Databricks SQL,6,10,4
+Databases,Front-end professionals,Datomic,1,1,0
+Databases,Front-end professionals,DuckDB,5,9,2
+Databases,Front-end professionals,Dynamodb,39,36,21
+Databases,Front-end professionals,Elasticsearch,51,65,28
+Databases,Front-end professionals,Firebase Realtime Database,56,41,24
+Databases,Front-end professionals,H2,8,4,2
+Databases,Front-end professionals,IBM DB2,1,0,0
+Databases,Front-end professionals,InfluxDB,3,3,2
+Databases,Front-end professionals,MariaDB,98,66,50
+Databases,Front-end professionals,Microsoft Access,13,7,5
+Databases,Front-end professionals,Microsoft SQL Server,80,52,39
+Databases,Front-end professionals,MongoDB,183,182,127
+Databases,Front-end professionals,MySQL,234,174,151
+Databases,Front-end professionals,Neo4J,9,12,4
+Databases,Front-end professionals,Oracle,23,19,9
+Databases,Front-end professionals,Pocketbase,7,16,4
+Databases,Front-end professionals,PostgreSQL,277,291,216
+Databases,Front-end professionals,Redis,84,117,52
+Databases,Front-end professionals,Snowflake,7,12,3
+Databases,Front-end professionals,SQLite,147,176,110
+Databases,Front-end professionals,Supabase,83,94,54
+Databases,Front-end professionals,Valkey,5,9,4
+Databases,Platform & DevOps professionals,Amazon Redshift,24,21,11
+Databases,Platform & DevOps professionals,BigQuery,46,37,23
+Databases,Platform & DevOps professionals,Cassandra,28,26,7
+Databases,Platform & DevOps professionals,Clickhouse,26,32,10
+Databases,Platform & DevOps professionals,Cloud Firestore,34,19,12
+Databases,Platform & DevOps professionals,Cockroachdb,17,23,6
+Databases,Platform & DevOps professionals,Cosmos DB,31,22,16
+Databases,Platform & DevOps professionals,Databricks SQL,22,23,9
+Databases,Platform & DevOps professionals,Datomic,4,7,4
+Databases,Platform & DevOps professionals,DuckDB,25,49,19
+Databases,Platform & DevOps professionals,Dynamodb,138,95,76
+Databases,Platform & DevOps professionals,Elasticsearch,164,104,68
+Databases,Platform & DevOps professionals,Firebase Realtime Database,19,19,11
+Databases,Platform & DevOps professionals,H2,29,14,12
+Databases,Platform & DevOps professionals,IBM DB2,15,10,7
+Databases,Platform & DevOps professionals,InfluxDB,49,36,21
+Databases,Platform & DevOps professionals,MariaDB,168,104,93
+Databases,Platform & DevOps professionals,Microsoft Access,15,8,7
+Databases,Platform & DevOps professionals,Microsoft SQL Server,144,52,48
+Databases,Platform & DevOps professionals,MongoDB,143,84,62
+Databases,Platform & DevOps professionals,MySQL,231,119,114
+Databases,Platform & DevOps professionals,Neo4J,24,28,14
+Databases,Platform & DevOps professionals,Oracle,59,22,18
+Databases,Platform & DevOps professionals,Pocketbase,13,15,9
+Databases,Platform & DevOps professionals,PostgreSQL,416,387,342
+Databases,Platform & DevOps professionals,Redis,246,200,153
+Databases,Platform & DevOps professionals,Snowflake,32,33,17
+Databases,Platform & DevOps professionals,SQLite,236,208,176
+Databases,Platform & DevOps professionals,Supabase,29,33,12
+Databases,Platform & DevOps professionals,Valkey,50,86,42
+Databases,Other professional developers,Amazon Redshift,113,134,52
+Databases,Other professional developers,BigQuery,273,252,132
+Databases,Other professional developers,Cassandra,134,240,69
+Databases,Other professional developers,Clickhouse,103,166,63
+Databases,Other professional developers,Cloud Firestore,313,257,179
+Databases,Other professional developers,Cockroachdb,61,124,32
+Databases,Other professional developers,Cosmos DB,227,251,129
+Databases,Other professional developers,Databricks SQL,133,149,69
+Databases,Other professional developers,Datomic,26,41,16
+Databases,Other professional developers,DuckDB,161,282,116
+Databases,Other professional developers,Dynamodb,447,382,234
+Databases,Other professional developers,Elasticsearch,706,684,382
+Databases,Other professional developers,Firebase Realtime Database,265,253,137
+Databases,Other professional developers,H2,198,117,91
+Databases,Other professional developers,IBM DB2,99,57,38
+Databases,Other professional developers,InfluxDB,174,143,76
+Databases,Other professional developers,MariaDB,889,628,523
+Databases,Other professional developers,Microsoft Access,223,78,66
+Databases,Other professional developers,Microsoft SQL Server,1398,928,876
+Databases,Other professional developers,MongoDB,960,838,573
+Databases,Other professional developers,MySQL,1560,993,885
+Databases,Other professional developers,Neo4J,139,210,73
+Databases,Other professional developers,Oracle,461,280,218
+Databases,Other professional developers,Pocketbase,50,74,29
+Databases,Other professional developers,PostgreSQL,2388,2415,1973
+Databases,Other professional developers,Redis,1166,1156,790
+Databases,Other professional developers,Snowflake,158,208,80
+Databases,Other professional developers,SQLite,2000,1773,1533
+Databases,Other professional developers,Supabase,262,331,159
+Databases,Other professional developers,Valkey,124,260,100
+Databases,Other respondents,Amazon Redshift,109,201,48
+Databases,Other respondents,BigQuery,226,307,130
+Databases,Other respondents,Cassandra,109,250,45
+Databases,Other respondents,Clickhouse,80,158,41
+Databases,Other respondents,Cloud Firestore,233,251,132
+Databases,Other respondents,Cockroachdb,53,146,25
+Databases,Other respondents,Cosmos DB,126,183,68
+Databases,Other respondents,Databricks SQL,178,242,94
+Databases,Other respondents,Datomic,39,101,24
+Databases,Other respondents,DuckDB,148,301,100
+Databases,Other respondents,Dynamodb,204,268,114
+Databases,Other respondents,Elasticsearch,444,495,229
+Databases,Other respondents,Firebase Realtime Database,221,270,121
+Databases,Other respondents,H2,150,139,64
+Databases,Other respondents,IBM DB2,128,145,60
+Databases,Other respondents,InfluxDB,169,213,99
+Databases,Other respondents,MariaDB,959,765,596
+Databases,Other respondents,Microsoft Access,350,177,136
+Databases,Other respondents,Microsoft SQL Server,985,677,561
+Databases,Other respondents,MongoDB,872,863,501
+Databases,Other respondents,MySQL,1616,1138,957
+Databases,Other respondents,Neo4J,127,218,71
+Databases,Other respondents,Oracle,406,329,184
+Databases,Other respondents,Pocketbase,71,144,41
+Databases,Other respondents,PostgreSQL,1738,1905,1379
+Databases,Other respondents,Redis,671,806,432
+Databases,Other respondents,Snowflake,144,254,86
+Databases,Other respondents,SQLite,1604,1479,1198
+Databases,Other respondents,Supabase,224,322,130
+Databases,Other respondents,Valkey,95,264,71
+Cloud & infrastructure,Data & AI professionals,Amazon Web Services (AWS),539,451,361
+Cloud & infrastructure,Data & AI professionals,Ansible,79,90,45
+Cloud & infrastructure,Data & AI professionals,APT,183,133,122
+Cloud & infrastructure,Data & AI professionals,Bun,28,47,17
+Cloud & infrastructure,Data & AI professionals,Cargo,115,140,91
+Cloud & infrastructure,Data & AI professionals,Chocolatey,81,45,30
+Cloud & infrastructure,Data & AI professionals,Cloudflare,119,118,81
+Cloud & infrastructure,Data & AI professionals,Composer,64,50,35
+Cloud & infrastructure,Data & AI professionals,Datadog,81,75,38
+Cloud & infrastructure,Data & AI professionals,Digital Ocean,78,58,36
+Cloud & infrastructure,Data & AI professionals,Docker,748,667,615
+Cloud & infrastructure,Data & AI professionals,Firebase,84,79,44
+Cloud & infrastructure,Data & AI professionals,Google Cloud,330,311,218
+Cloud & infrastructure,Data & AI professionals,Gradle,70,40,28
+Cloud & infrastructure,Data & AI professionals,Heroku,39,35,14
+Cloud & infrastructure,Data & AI professionals,Homebrew,261,205,191
+Cloud & infrastructure,Data & AI professionals,IBM Cloud,20,22,5
+Cloud & infrastructure,Data & AI professionals,Kubernetes,299,381,226
+Cloud & infrastructure,Data & AI professionals,Make,238,162,135
+Cloud & infrastructure,Data & AI professionals,Maven (build tool),113,70,55
+Cloud & infrastructure,Data & AI professionals,Microsoft Azure,314,239,191
+Cloud & infrastructure,Data & AI professionals,MSBuild,54,33,24
+Cloud & infrastructure,Data & AI professionals,Netlify,53,37,22
+Cloud & infrastructure,Data & AI professionals,New Relic,14,14,3
+Cloud & infrastructure,Data & AI professionals,Ninja,36,34,23
+Cloud & infrastructure,Data & AI professionals,npm,353,175,151
+Cloud & infrastructure,Data & AI professionals,NuGet,77,51,43
+Cloud & infrastructure,Data & AI professionals,Pacman,62,59,48
+Cloud & infrastructure,Data & AI professionals,Pip,686,456,445
+Cloud & infrastructure,Data & AI professionals,pnpm,77,60,49
+Cloud & infrastructure,Data & AI professionals,Podman,93,114,63
+Cloud & infrastructure,Data & AI professionals,Poetry,239,142,93
+Cloud & infrastructure,Data & AI professionals,Prometheus,90,102,56
+Cloud & infrastructure,Data & AI professionals,Railway,7,13,5
+Cloud & infrastructure,Data & AI professionals,Splunk,31,22,11
+Cloud & infrastructure,Data & AI professionals,Supabase,54,63,32
+Cloud & infrastructure,Data & AI professionals,Terraform,211,261,155
+Cloud & infrastructure,Data & AI professionals,Vercel,66,70,39
+Cloud & infrastructure,Data & AI professionals,Vite,129,104,83
+Cloud & infrastructure,Data & AI professionals,Webpack,69,35,24
+Cloud & infrastructure,Data & AI professionals,Yandex Cloud,2,9,1
+Cloud & infrastructure,Data & AI professionals,Yarn,110,55,40
+Cloud & infrastructure,Full-stack professionals,Amazon Web Services (AWS),2683,2189,1694
+Cloud & infrastructure,Full-stack professionals,Ansible,536,550,305
+Cloud & infrastructure,Full-stack professionals,APT,983,717,698
+Cloud & infrastructure,Full-stack professionals,Bun,480,605,322
+Cloud & infrastructure,Full-stack professionals,Cargo,767,867,612
+Cloud & infrastructure,Full-stack professionals,Chocolatey,688,340,290
+Cloud & infrastructure,Full-stack professionals,Cloudflare,1341,1257,932
+Cloud & infrastructure,Full-stack professionals,Composer,932,622,578
+Cloud & infrastructure,Full-stack professionals,Datadog,498,408,278
+Cloud & infrastructure,Full-stack professionals,Digital Ocean,807,644,469
+Cloud & infrastructure,Full-stack professionals,Docker,4482,3859,3510
+Cloud & infrastructure,Full-stack professionals,Firebase,837,696,468
+Cloud & infrastructure,Full-stack professionals,Google Cloud,1382,1158,808
+Cloud & infrastructure,Full-stack professionals,Gradle,837,510,416
+Cloud & infrastructure,Full-stack professionals,Heroku,423,228,128
+Cloud & infrastructure,Full-stack professionals,Homebrew,1572,1101,1068
+Cloud & infrastructure,Full-stack professionals,IBM Cloud,36,47,11
+Cloud & infrastructure,Full-stack professionals,Kubernetes,1472,1908,1040
+Cloud & infrastructure,Full-stack professionals,Make,1055,628,553
+Cloud & infrastructure,Full-stack professionals,Maven (build tool),955,552,510
+Cloud & infrastructure,Full-stack professionals,Microsoft Azure,1693,1288,1049
+Cloud & infrastructure,Full-stack professionals,MSBuild,745,433,413
+Cloud & infrastructure,Full-stack professionals,Netlify,458,327,245
+Cloud & infrastructure,Full-stack professionals,New Relic,240,148,105
+Cloud & infrastructure,Full-stack professionals,Ninja,131,96,66
+Cloud & infrastructure,Full-stack professionals,npm,4495,2758,2713
+Cloud & infrastructure,Full-stack professionals,NuGet,1495,1057,1018
+Cloud & infrastructure,Full-stack professionals,Pacman,447,326,301
+Cloud & infrastructure,Full-stack professionals,Pip,2116,1144,1073
+Cloud & infrastructure,Full-stack professionals,pnpm,1165,945,760
+Cloud & infrastructure,Full-stack professionals,Podman,564,647,367
+Cloud & infrastructure,Full-stack professionals,Poetry,394,239,178
+Cloud & infrastructure,Full-stack professionals,Prometheus,544,578,353
+Cloud & infrastructure,Full-stack professionals,Railway,116,110,64
+Cloud & infrastructure,Full-stack professionals,Splunk,201,147,100
+Cloud & infrastructure,Full-stack professionals,Supabase,424,504,269
+Cloud & infrastructure,Full-stack professionals,Terraform,904,1051,549
+Cloud & infrastructure,Full-stack professionals,Vercel,889,627,471
+Cloud & infrastructure,Full-stack professionals,Vite,2440,2137,1863
+Cloud & infrastructure,Full-stack professionals,Webpack,1810,628,562
+Cloud & infrastructure,Full-stack professionals,Yandex Cloud,20,29,11
+Cloud & infrastructure,Full-stack professionals,Yarn,1776,903,789
+Cloud & infrastructure,Back-end professionals,Amazon Web Services (AWS),1699,1393,1160
+Cloud & infrastructure,Back-end professionals,Ansible,396,354,211
+Cloud & infrastructure,Back-end professionals,APT,544,338,335
+Cloud & infrastructure,Back-end professionals,Bun,123,159,67
+Cloud & infrastructure,Back-end professionals,Cargo,508,567,433
+Cloud & infrastructure,Back-end professionals,Chocolatey,269,132,112
+Cloud & infrastructure,Back-end professionals,Cloudflare,579,556,411
+Cloud & infrastructure,Back-end professionals,Composer,348,251,234
+Cloud & infrastructure,Back-end professionals,Datadog,471,391,298
+Cloud & infrastructure,Back-end professionals,Digital Ocean,328,284,199
+Cloud & infrastructure,Back-end professionals,Docker,2678,2266,2155
+Cloud & infrastructure,Back-end professionals,Firebase,257,227,132
+Cloud & infrastructure,Back-end professionals,Google Cloud,734,610,425
+Cloud & infrastructure,Back-end professionals,Gradle,549,373,323
+Cloud & infrastructure,Back-end professionals,Heroku,139,80,44
+Cloud & infrastructure,Back-end professionals,Homebrew,940,678,661
+Cloud & infrastructure,Back-end professionals,IBM Cloud,20,28,12
+Cloud & infrastructure,Back-end professionals,Kubernetes,1419,1487,1067
+Cloud & infrastructure,Back-end professionals,Make,818,529,475
+Cloud & infrastructure,Back-end professionals,Maven (build tool),778,469,452
+Cloud & infrastructure,Back-end professionals,Microsoft Azure,750,612,496
+Cloud & infrastructure,Back-end professionals,MSBuild,313,212,202
+Cloud & infrastructure,Back-end professionals,Netlify,99,62,41
+Cloud & infrastructure,Back-end professionals,New Relic,173,113,87
+Cloud & infrastructure,Back-end professionals,Ninja,113,87,72
+Cloud & infrastructure,Back-end professionals,npm,1617,749,716
+Cloud & infrastructure,Back-end professionals,NuGet,559,426,408
+Cloud & infrastructure,Back-end professionals,Pacman,250,204,187
+Cloud & infrastructure,Back-end professionals,Pip,1255,634,605
+Cloud & infrastructure,Back-end professionals,pnpm,318,208,168
+Cloud & infrastructure,Back-end professionals,Podman,430,452,298
+Cloud & infrastructure,Back-end professionals,Poetry,346,180,142
+Cloud & infrastructure,Back-end professionals,Prometheus,626,554,396
+Cloud & infrastructure,Back-end professionals,Railway,37,36,23
+Cloud & infrastructure,Back-end professionals,Splunk,207,114,84
+Cloud & infrastructure,Back-end professionals,Supabase,100,119,60
+Cloud & infrastructure,Back-end professionals,Terraform,761,744,478
+Cloud & infrastructure,Back-end professionals,Vercel,179,113,72
+Cloud & infrastructure,Back-end professionals,Vite,476,345,277
+Cloud & infrastructure,Back-end professionals,Webpack,338,111,81
+Cloud & infrastructure,Back-end professionals,Yandex Cloud,17,23,13
+Cloud & infrastructure,Back-end professionals,Yarn,572,241,211
+Cloud & infrastructure,Front-end professionals,Amazon Web Services (AWS),260,206,149
+Cloud & infrastructure,Front-end professionals,Ansible,23,22,9
+Cloud & infrastructure,Front-end professionals,APT,53,29,28
+Cloud & infrastructure,Front-end professionals,Bun,57,84,36
+Cloud & infrastructure,Front-end professionals,Cargo,39,59,35
+Cloud & infrastructure,Front-end professionals,Chocolatey,57,33,25
+Cloud & infrastructure,Front-end professionals,Cloudflare,132,132,84
+Cloud & infrastructure,Front-end professionals,Composer,54,28,22
+Cloud & infrastructure,Front-end professionals,Datadog,53,39,27
+Cloud & infrastructure,Front-end professionals,Digital Ocean,67,43,29
+Cloud & infrastructure,Front-end professionals,Docker,420,363,308
+Cloud & infrastructure,Front-end professionals,Firebase,139,116,81
+Cloud & infrastructure,Front-end professionals,Google Cloud,138,111,67
+Cloud & infrastructure,Front-end professionals,Gradle,60,28,20
+Cloud & infrastructure,Front-end professionals,Heroku,44,28,15
+Cloud & infrastructure,Front-end professionals,Homebrew,219,157,157
+Cloud & infrastructure,Front-end professionals,IBM Cloud,5,6,2
+Cloud & infrastructure,Front-end professionals,Kubernetes,104,124,57
+Cloud & infrastructure,Front-end professionals,Make,59,32,30
+Cloud & infrastructure,Front-end professionals,Maven (build tool),55,23,20
+Cloud & infrastructure,Front-end professionals,Microsoft Azure,106,85,53
+Cloud & infrastructure,Front-end professionals,MSBuild,15,6,6
+Cloud & infrastructure,Front-end professionals,Netlify,113,84,70
+Cloud & infrastructure,Front-end professionals,New Relic,21,16,13
+Cloud & infrastructure,Front-end professionals,Ninja,8,2,2
+Cloud & infrastructure,Front-end professionals,npm,573,400,394
+Cloud & infrastructure,Front-end professionals,NuGet,49,27,25
+Cloud & infrastructure,Front-end professionals,Pacman,22,17,16
+Cloud & infrastructure,Front-end professionals,Pip,125,72,64
+Cloud & infrastructure,Front-end professionals,pnpm,224,221,172
+Cloud & infrastructure,Front-end professionals,Podman,33,35,18
+Cloud & infrastructure,Front-end professionals,Poetry,23,7,6
+Cloud & infrastructure,Front-end professionals,Prometheus,16,10,4
+Cloud & infrastructure,Front-end professionals,Railway,14,13,7
+Cloud & infrastructure,Front-end professionals,Splunk,19,8,6
+Cloud & infrastructure,Front-end professionals,Supabase,71,82,49
+Cloud & infrastructure,Front-end professionals,Terraform,36,41,15
+Cloud & infrastructure,Front-end professionals,Vercel,178,144,112
+Cloud & infrastructure,Front-end professionals,Vite,431,408,359
+Cloud & infrastructure,Front-end professionals,Webpack,344,129,124
+Cloud & infrastructure,Front-end professionals,Yandex Cloud,1,3,1
+Cloud & infrastructure,Front-end professionals,Yarn,283,156,142
+Cloud & infrastructure,Platform & DevOps professionals,Amazon Web Services (AWS),380,303,273
+Cloud & infrastructure,Platform & DevOps professionals,Ansible,270,235,173
+Cloud & infrastructure,Platform & DevOps professionals,APT,240,163,161
+Cloud & infrastructure,Platform & DevOps professionals,Bun,39,35,19
+Cloud & infrastructure,Platform & DevOps professionals,Cargo,133,128,97
+Cloud & infrastructure,Platform & DevOps professionals,Chocolatey,115,60,48
+Cloud & infrastructure,Platform & DevOps professionals,Cloudflare,166,152,117
+Cloud & infrastructure,Platform & DevOps professionals,Composer,77,48,43
+Cloud & infrastructure,Platform & DevOps professionals,Datadog,101,66,45
+Cloud & infrastructure,Platform & DevOps professionals,Digital Ocean,80,61,44
+Cloud & infrastructure,Platform & DevOps professionals,Docker,582,460,449
+Cloud & infrastructure,Platform & DevOps professionals,Firebase,58,35,23
+Cloud & infrastructure,Platform & DevOps professionals,Google Cloud,181,143,100
+Cloud & infrastructure,Platform & DevOps professionals,Gradle,101,48,41
+Cloud & infrastructure,Platform & DevOps professionals,Heroku,31,15,9
+Cloud & infrastructure,Platform & DevOps professionals,Homebrew,230,154,149
+Cloud & infrastructure,Platform & DevOps professionals,IBM Cloud,13,10,5
+Cloud & infrastructure,Platform & DevOps professionals,Kubernetes,387,403,309
+Cloud & infrastructure,Platform & DevOps professionals,Make,241,161,145
+Cloud & infrastructure,Platform & DevOps professionals,Maven (build tool),119,59,49
+Cloud & infrastructure,Platform & DevOps professionals,Microsoft Azure,214,146,116
+Cloud & infrastructure,Platform & DevOps professionals,MSBuild,63,31,30
+Cloud & infrastructure,Platform & DevOps professionals,Netlify,22,12,11
+Cloud & infrastructure,Platform & DevOps professionals,New Relic,44,21,16
+Cloud & infrastructure,Platform & DevOps professionals,Ninja,41,29,23
+Cloud & infrastructure,Platform & DevOps professionals,npm,377,143,139
+Cloud & infrastructure,Platform & DevOps professionals,NuGet,122,58,53
+Cloud & infrastructure,Platform & DevOps professionals,Pacman,77,56,53
+Cloud & infrastructure,Platform & DevOps professionals,Pip,399,195,195
+Cloud & infrastructure,Platform & DevOps professionals,pnpm,88,52,43
+Cloud & infrastructure,Platform & DevOps professionals,Podman,164,158,117
+Cloud & infrastructure,Platform & DevOps professionals,Poetry,126,63,52
+Cloud & infrastructure,Platform & DevOps professionals,Prometheus,231,212,165
+Cloud & infrastructure,Platform & DevOps professionals,Railway,7,8,4
+Cloud & infrastructure,Platform & DevOps professionals,Splunk,57,38,21
+Cloud & infrastructure,Platform & DevOps professionals,Supabase,25,27,12
+Cloud & infrastructure,Platform & DevOps professionals,Terraform,371,346,268
+Cloud & infrastructure,Platform & DevOps professionals,Vercel,56,32,24
+Cloud & infrastructure,Platform & DevOps professionals,Vite,123,84,67
+Cloud & infrastructure,Platform & DevOps professionals,Webpack,86,25,19
+Cloud & infrastructure,Platform & DevOps professionals,Yandex Cloud,9,7,6
+Cloud & infrastructure,Platform & DevOps professionals,Yarn,161,56,54
+Cloud & infrastructure,Other professional developers,Amazon Web Services (AWS),1792,1519,1191
+Cloud & infrastructure,Other professional developers,Ansible,538,536,330
+Cloud & infrastructure,Other professional developers,APT,988,703,680
+Cloud & infrastructure,Other professional developers,Bun,240,270,149
+Cloud & infrastructure,Other professional developers,Cargo,846,862,671
+Cloud & infrastructure,Other professional developers,Chocolatey,572,289,241
+Cloud & infrastructure,Other professional developers,Cloudflare,892,857,651
+Cloud & infrastructure,Other professional developers,Composer,410,273,231
+Cloud & infrastructure,Other professional developers,Datadog,346,282,180
+Cloud & infrastructure,Other professional developers,Digital Ocean,452,365,265
+Cloud & infrastructure,Other professional developers,Docker,3192,2702,2453
+Cloud & infrastructure,Other professional developers,Firebase,735,606,463
+Cloud & infrastructure,Other professional developers,Google Cloud,1077,883,636
+Cloud & infrastructure,Other professional developers,Gradle,806,490,424
+Cloud & infrastructure,Other professional developers,Heroku,226,144,83
+Cloud & infrastructure,Other professional developers,Homebrew,1185,855,835
+Cloud & infrastructure,Other professional developers,IBM Cloud,49,68,31
+Cloud & infrastructure,Other professional developers,Kubernetes,1112,1396,812
+Cloud & infrastructure,Other professional developers,Make,1322,813,759
+Cloud & infrastructure,Other professional developers,Maven (build tool),755,450,405
+Cloud & infrastructure,Other professional developers,Microsoft Azure,1233,999,820
+Cloud & infrastructure,Other professional developers,MSBuild,762,475,454
+Cloud & infrastructure,Other professional developers,Netlify,229,160,122
+Cloud & infrastructure,Other professional developers,New Relic,164,117,77
+Cloud & infrastructure,Other professional developers,Ninja,469,360,305
+Cloud & infrastructure,Other professional developers,npm,2380,1298,1247
+Cloud & infrastructure,Other professional developers,NuGet,1038,722,691
+Cloud & infrastructure,Other professional developers,Pacman,448,356,327
+Cloud & infrastructure,Other professional developers,Pip,1975,1132,1090
+Cloud & infrastructure,Other professional developers,pnpm,543,437,347
+Cloud & infrastructure,Other professional developers,Podman,543,584,380
+Cloud & infrastructure,Other professional developers,Poetry,403,211,168
+Cloud & infrastructure,Other professional developers,Prometheus,497,492,332
+Cloud & infrastructure,Other professional developers,Railway,53,48,26
+Cloud & infrastructure,Other professional developers,Splunk,201,138,88
+Cloud & infrastructure,Other professional developers,Supabase,229,257,135
+Cloud & infrastructure,Other professional developers,Terraform,729,787,475
+Cloud & infrastructure,Other professional developers,Vercel,410,321,226
+Cloud & infrastructure,Other professional developers,Vite,983,805,688
+Cloud & infrastructure,Other professional developers,Webpack,682,252,197
+Cloud & infrastructure,Other professional developers,Yandex Cloud,32,31,17
+Cloud & infrastructure,Other professional developers,Yarn,838,412,357
+Cloud & infrastructure,Other respondents,Amazon Web Services (AWS),1058,1042,681
+Cloud & infrastructure,Other respondents,Ansible,498,577,352
+Cloud & infrastructure,Other respondents,APT,873,699,633
+Cloud & infrastructure,Other respondents,Bun,197,293,140
+Cloud & infrastructure,Other respondents,Cargo,692,736,555
+Cloud & infrastructure,Other respondents,Chocolatey,438,294,203
+Cloud & infrastructure,Other respondents,Cloudflare,773,772,552
+Cloud & infrastructure,Other respondents,Composer,329,265,179
+Cloud & infrastructure,Other respondents,Datadog,172,185,84
+Cloud & infrastructure,Other respondents,Digital Ocean,314,342,189
+Cloud & infrastructure,Other respondents,Docker,2094,1926,1579
+Cloud & infrastructure,Other respondents,Firebase,419,418,239
+Cloud & infrastructure,Other respondents,Google Cloud,861,779,521
+Cloud & infrastructure,Other respondents,Gradle,480,334,231
+Cloud & infrastructure,Other respondents,Heroku,159,175,57
+Cloud & infrastructure,Other respondents,Homebrew,701,555,490
+Cloud & infrastructure,Other respondents,IBM Cloud,84,160,47
+Cloud & infrastructure,Other respondents,Kubernetes,727,1073,546
+Cloud & infrastructure,Other respondents,Make,983,724,606
+Cloud & infrastructure,Other respondents,Maven (build tool),512,354,262
+Cloud & infrastructure,Other respondents,Microsoft Azure,748,720,473
+Cloud & infrastructure,Other respondents,MSBuild,256,215,139
+Cloud & infrastructure,Other respondents,Netlify,241,236,133
+Cloud & infrastructure,Other respondents,New Relic,94,121,49
+Cloud & infrastructure,Other respondents,Ninja,248,254,156
+Cloud & infrastructure,Other respondents,npm,1674,982,900
+Cloud & infrastructure,Other respondents,NuGet,421,332,255
+Cloud & infrastructure,Other respondents,Pacman,534,496,407
+Cloud & infrastructure,Other respondents,Pip,1753,1110,1035
+Cloud & infrastructure,Other respondents,pnpm,376,324,237
+Cloud & infrastructure,Other respondents,Podman,449,526,325
+Cloud & infrastructure,Other respondents,Poetry,319,245,146
+Cloud & infrastructure,Other respondents,Prometheus,352,463,271
+Cloud & infrastructure,Other respondents,Railway,61,119,40
+Cloud & infrastructure,Other respondents,Splunk,152,176,76
+Cloud & infrastructure,Other respondents,Supabase,180,256,114
+Cloud & infrastructure,Other respondents,Terraform,460,587,313
+Cloud & infrastructure,Other respondents,Vercel,377,340,213
+Cloud & infrastructure,Other respondents,Vite,656,575,462
+Cloud & infrastructure,Other respondents,Webpack,352,244,151
+Cloud & infrastructure,Other respondents,Yandex Cloud,52,103,31
+Cloud & infrastructure,Other respondents,Yarn,441,315,208

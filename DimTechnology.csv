@@ -1,0 +1,115 @@
+TechnologyKey,Technology,CategoryLabel
+1,Ada,Languages
+2,Assembly,Languages
+3,Bash/Shell (all shells),Languages
+4,C,Languages
+5,C#,Languages
+6,C++,Languages
+7,COBOL,Languages
+8,Dart,Languages
+9,Delphi,Languages
+10,Elixir,Languages
+11,Erlang,Languages
+12,F#,Languages
+13,Fortran,Languages
+14,GDScript,Languages
+15,Gleam,Languages
+16,Go,Languages
+17,Groovy,Languages
+18,HTML/CSS,Languages
+19,Java,Languages
+20,JavaScript,Languages
+21,Kotlin,Languages
+22,Lisp,Languages
+23,Lua,Languages
+24,MATLAB,Languages
+25,MicroPython,Languages
+26,Mojo,Languages
+27,OCaml,Languages
+28,Perl,Languages
+29,PHP,Languages
+30,PowerShell,Languages
+31,Prolog,Languages
+32,Python,Languages
+33,R,Languages
+34,Ruby,Languages
+35,Rust,Languages
+36,Scala,Languages
+37,SQL,Languages
+38,Swift,Languages
+39,TypeScript,Languages
+40,VBA,Languages
+41,Visual Basic (.Net),Languages
+42,Zig,Languages
+43,Amazon Redshift,Databases
+44,BigQuery,Databases
+45,Cassandra,Databases
+46,Clickhouse,Databases
+47,Cloud Firestore,Databases
+48,Cockroachdb,Databases
+49,Cosmos DB,Databases
+50,Databricks SQL,Databases
+51,Datomic,Databases
+52,DuckDB,Databases
+53,Dynamodb,Databases
+54,Elasticsearch,Databases
+55,Firebase Realtime Database,Databases
+56,H2,Databases
+57,IBM DB2,Databases
+58,InfluxDB,Databases
+59,MariaDB,Databases
+60,Microsoft Access,Databases
+61,Microsoft SQL Server,Databases
+62,MongoDB,Databases
+63,MySQL,Databases
+64,Neo4J,Databases
+65,Oracle,Databases
+66,Pocketbase,Databases
+67,PostgreSQL,Databases
+68,Redis,Databases
+69,Snowflake,Databases
+70,SQLite,Databases
+71,Supabase,Databases
+72,Valkey,Databases
+73,Amazon Web Services (AWS),Cloud & infrastructure
+74,Ansible,Cloud & infrastructure
+75,APT,Cloud & infrastructure
+76,Bun,Cloud & infrastructure
+77,Cargo,Cloud & infrastructure
+78,Chocolatey,Cloud & infrastructure
+79,Cloudflare,Cloud & infrastructure
+80,Composer,Cloud & infrastructure
+81,Datadog,Cloud & infrastructure
+82,Digital Ocean,Cloud & infrastructure
+83,Docker,Cloud & infrastructure
+84,Firebase,Cloud & infrastructure
+85,Google Cloud,Cloud & infrastructure
+86,Gradle,Cloud & infrastructure
+87,Heroku,Cloud & infrastructure
+88,Homebrew,Cloud & infrastructure
+89,IBM Cloud,Cloud & infrastructure
+90,Kubernetes,Cloud & infrastructure
+91,Make,Cloud & infrastructure
+92,Maven (build tool),Cloud & infrastructure
+93,Microsoft Azure,Cloud & infrastructure
+94,MSBuild,Cloud & infrastructure
+95,Netlify,Cloud & infrastructure
+96,New Relic,Cloud & infrastructure
+97,Ninja,Cloud & infrastructure
+98,npm,Cloud & infrastructure
+99,NuGet,Cloud & infrastructure
+100,Pacman,Cloud & infrastructure
+101,Pip,Cloud & infrastructure
+102,pnpm,Cloud & infrastructure
+103,Podman,Cloud & infrastructure
+104,Poetry,Cloud & infrastructure
+105,Prometheus,Cloud & infrastructure
+106,Railway,Cloud & infrastructure
+107,Splunk,Cloud & infrastructure
+108,Supabase,Cloud & infrastructure
+109,Terraform,Cloud & infrastructure
+110,Vercel,Cloud & infrastructure
+111,Vite,Cloud & infrastructure
+112,Webpack,Cloud & infrastructure
+113,Yandex Cloud,Cloud & infrastructure
+114,Yarn,Cloud & infrastructure

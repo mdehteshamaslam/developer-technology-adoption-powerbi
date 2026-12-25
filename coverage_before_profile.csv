@@ -1,0 +1,10 @@
+Field,Rows,BlankOrNull,Distinct
+Category,21,0,3
+Cohort,21,0,7
+Respondents,21,0,7
+HaveAnswered,21,0,21
+WantAnswered,21,0,21
+Paired,21,0,21
+HaveOnly,21,0,21
+WantOnly,21,0,1
+Neither,21,0,21
